@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Register/Login Page</title>
+ 
+</head>
+<body>
+  <div href="#" class="container" id="register">
+    <h2>Register</h2>
+    <form action="#login">
+      <label for="name">Name:</label>
+      <input type="text" id="name" name="name" required /><br><br>
+
+      <label for="email">Email:</label>
+      <input
+        type="email" id="email" name="email"
+        required pattern="^[a-zA-Z0-9._%+-]+@gmail.com$"
+        title="Email must be a valid Gmail address"
+      /><br><br>
+
+      <label for="phone">Phone:</label>
+      <input
+        type="tel" id="phone" name="phone"
+        required pattern="^(?:\+8801|01)[0-9]{9}$"
+        title="Valid BD phone: +8801XXXXXXXXX or 01XXXXXXXXX"
+      /><br><br>
+
+      <button type="submit">Register</button>
+    </form>
+  </div>
+  
+</body>
+</html>
